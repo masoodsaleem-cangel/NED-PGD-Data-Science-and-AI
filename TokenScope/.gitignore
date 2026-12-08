@@ -1,0 +1,18 @@
+# Build directories
+build/
+dist/
+
+# Compiled binaries
+*.exe
+*.dll
+*.obj
+*.lib
+*.msi
+
+# AI models
+*.gguf
+
+# Temporary files
+*.log
+__pycache__/
+.vscode/
