@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/USERNAME/NED-PGD-Data-Science-and-AI/releases/download/tokenscope-v1.1.0/TokenScope-1.1.0-x64.msi">
+  <a href="https://github.com/masoodsaleem-cangel/NED-PGD-Data-Science-and-AI/releases/download/tokenscope-v1.1.0/TokenScope-1.1.0-x64.msi">
     <img src="https://img.shields.io/badge/Download-Windows_Installer-0078D4?style=for-the-badge&logo=windows&logoColor=white">
   </a>
   <a href="https://github.com/masoodsaleem-cangel/NED-PGD-Data-Science-and-AI/releases/download/tokenscope-v1.1.0/TokenScope-1.1.0-portable-x64.zip">
