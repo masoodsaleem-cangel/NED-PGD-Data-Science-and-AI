@@ -1,4 +1,32 @@
-# TokenScope
+<p align="center">
+  <img src="src/ts.ico" width="80" alt="TokenScope">
+</p>
+
+<h1 align="center">TokenScope</h1>
+
+<p align="center">
+  Explore the inner workings of Large Language Models in 3D.
+</p>
+
+<p align="center">
+  <a href="https://github.com/USERNAME/NED-PGD-Data-Science-and-AI/releases/download/tokenscope-v1.1.0/TokenScope-1.1.0-x64.msi">
+    <img src="https://img.shields.io/badge/Download-Windows_Installer-0078D4?style=for-the-badge&logo=windows&logoColor=white">
+  </a>
+  <a href="https://github.com/masoodsaleem-cangel/NED-PGD-Data-Science-and-AI/releases/download/tokenscope-v1.1.0/TokenScope-1.1.0-portable-x64.zip">
+    <img src="https://img.shields.io/badge/Download-Portable_ZIP-00A86B?style=for-the-badge&logo=files&logoColor=white">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-1.1.0-blue?style=flat-square">
+  <img src="https://img.shields.io/badge/Platform-Windows_x64-0078D4?style=flat-square">
+  <img src="https://img.shields.io/badge/Language-C++17-00599C?style=flat-square&logo=cplusplus">
+  <img src="https://img.shields.io/badge/Graphics-OpenGL-5586A4?style=flat-square&logo=opengl">
+  <img src="https://img.shields.io/badge/Inference-llama.cpp-orange?style=flat-square">
+  <img src="https://img.shields.io/badge/Execution-100%25_Local-success?style=flat-square">
+</p>
+
+---
 
 A Windows C++ viewer for watching a local language model generate text. Each position in the timeline contains the token's final hidden state, the model's next-token probabilities, and the attention rows captured during that decode.
 
