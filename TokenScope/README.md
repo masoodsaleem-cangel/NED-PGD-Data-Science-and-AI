@@ -27,13 +27,6 @@
 </p>
 
 ---
-## 🎬 TokenScope in Action
-
-<p align="center">
-  <img src="./ts_preview.gif" width="100%" alt="TokenScope — Live 3D LLM Visualization">
-</p>
-
----
 
 A Windows C++ viewer for watching a local language model generate text. Each position in the timeline contains the token's final hidden state, the model's next-token probabilities, and the attention rows captured during that decode.
 
@@ -174,3 +167,25 @@ SDK builds link all import libraries found in the SDK library directory and copy
 Verified on Windows x64 with CMake, Ninja and MinGW GCC 15.1. Qwen ran with Vulkan GPU offload on Intel UHD Graphics 620. Ornith was checked in a short CPU run with 4,096 output dimensions, 32 layers and 16 heads. All three scenes rendered on OpenGL 4.5.
 
 Third-party source and runtime notices are in `vendor` and `bin`. The build uses GLFW 3.4, Dear ImGui 1.91.9b, generated GLAD 4.5 compatibility bindings and nlohmann/json 3.11.3. [llama.cpp C API](https://github.com/ggml-org/llama.cpp/blob/427291b5b/include/llama.h) · [Attention graph](https://github.com/ggml-org/llama.cpp/blob/427291b5b/src/llama-graph.cpp) · [GLFW](https://github.com/glfw/glfw/tree/3.4) · [Dear ImGui](https://github.com/ocornut/imgui/tree/v1.91.9b) · [GLAD bindings](https://github.com/JoeyDeVries/LearnOpenGL/tree/master/includes/glad) · [nlohmann/json](https://github.com/nlohmann/json/tree/v3.11.3)
+
+---
+
+<h2 align="center">Creator & Developer</h2>
+
+<p align="center">
+  <strong>Muhammad Masood Saleem</strong><br>
+  Programmer
+</p>
+
+<p align="center">
+  <a href="mailto:masoodsaleem@hotmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-0078D4?style=for-the-badge&logo=maildotru&logoColor=white">
+  </a>
+  <a href="https://github.com/masoodsaleem-cangel">
+    <img src="https://img.shields.io/badge/GitHub-View_Profile-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
+
+<p align="center">
+  <sub>Built with curiosity, driven by the desire to understand how machines think.</sub>
+</p>
