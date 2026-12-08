@@ -27,6 +27,9 @@
 </p>
 
 ---
+## 🎬 TokenScope in Action
+
+[▶ Watch TokenScope Preview](./Preview.mp4)
 
 A Windows C++ viewer for watching a local language model generate text. Each position in the timeline contains the token's final hidden state, the model's next-token probabilities, and the attention rows captured during that decode.
 
